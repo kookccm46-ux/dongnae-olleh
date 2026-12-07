@@ -3,7 +3,7 @@
   const asset = name => 'images5/web/' + name.replace(/\.[^.]+$/, '.webp');
   const photos = (...names) => names.map(asset);
   const places = {
-    tomb: {name:'복천동 고분군', cover:'Rectangle_184.png', category:'history', description:'초록 언덕 사이로 이어지는 고분군.\n고대 동래의 흔적을 따라\n천천히 걸어보세요.', media:photos('gobun1.jpg','gobun2.jpg','gobun3.jpg','Rectangle_184.png')},
+    tomb: {name:'복천동 고분군', cover:'Rectangle_184.png', category:'history', description:'초록 언덕 사이로 이어지는 고분군.\n고대 동래의 흔적을 따라\n천천히 걸어보세요.', media:photos('gobun1.jpg','gobun2.jpg','gobun3.jpg')},
     museum: {name:'복천박물관', cover:'gate.jpg', category:'history', description:'복천동 고분군의 출토 유물을 만나는 곳.\n옛 동래의 생활과 문화를\n전시로 살펴보세요.', media:photos('mus1.jpg','mu2.jpg','mu3.jpg')},
     fortress: {name:'동래읍성', cover:'up.jpg', category:'history', description:'성곽을 따라 도시의 풍경을 만나는 길.\n동래의 역사와 탁 트인 전망을\n함께 즐겨보세요.', media:photos('ms1.jpg','ms2.jpg','ms3.jpg')},
     school: {name:'동래향교', cover:'HHH.jpg', category:'history', description:'배움의 역사가 깃든 조선시대 향교.\n기와지붕과 고요한 마당에서\n옛 정취를 느껴보세요.', media:photos('hyang1.jpg','hyang2.jpg','hyang3.jpg','hyang4.jpg')},
@@ -16,7 +16,7 @@
     woo: {name:'우장춘기념관', cover:'woo3.jpg', category:'rest', description:'우장춘 박사의 삶과 연구를 만나는 곳.\n전시를 둘러보고\n주변에서 잠시 쉬어가세요.', media:photos('woo1.jpg','woo2.jpg','woo4.jpg','woojang.jpg')},
     stream: {name:'온천천 시민공원', cover:'ssi.jpg', category:'rest', description:'물길을 따라 이어지는 도심 산책로.\n봄꽃과 초록 풍경 사이로\n가볍게 걸으며 쉬어가세요.', media:photos('hacheoncheon.jpg','haha1.JPG','haha2.jpg')},
     lessai: {name:"르쎄 L’essai", cover:'lessai.jpg', category:'cafe', description:'온천천 곁에서 즐기는 커피와 케이크.\n산책 뒤 달콤한 디저트와 함께\n여유로운 시간을 보내보세요.', media:photos('cafw3.jpg','cafe4.jpg','cafe2.jpg'), source:'https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=cb3c8531-c3e3-400d-8e8a-9f97c6a59a69'},
-    cafeStreet: {name:'온천천 카페거리', cover:'CS banch.jpg', category:'cafe', description:'온천천을 따라 이어지는 카페 나들이.\n골목의 작은 가게와 풍경 속에서\n취향에 맞는 쉼표를 찾아보세요.', media:photos('cs2.JPG','cs3.JPG','cs33.JPG'), source:'https://triple.guide/attractions/9e1cce11-26c2-46ff-9fd6-a925cc21517d'},
+    cafeStreet: {name:'온천천 카페거리', cover:'CS_banch.webp', category:'cafe', description:'온천천을 따라 이어지는 카페 나들이.\n골목의 작은 가게와 풍경 속에서\n취향에 맞는 쉼표를 찾아보세요.', media:photos('cs2.JPG','cs3.JPG','cs33.JPG'), source:'https://triple.guide/attractions/9e1cce11-26c2-46ff-9fd6-a925cc21517d'},
     marine: {name:'부산해양자연사박물관', cover:'Rectangle_188.jpg', category:'history', description:'다채로운 해양 생물 표본을 만나는 곳.\n아이와 함께 전시를 둘러보며\n바다의 세계를 발견해보세요.', media:photos('cg2.jpg','V.jpg','sg.JPG')},
     science: {name:'장영실 과학동산', cover:'Rectangle_190.jpg', category:'rest', description:'옛 과학기구를 만나는 야외 공간.\n장영실의 발명 이야기를 따라\n가족과 함께 둘러보세요.', media:photos('Rectangle_190.jpg','img_1_1_2.jpg')},
     private: {name:'사생활 동래점', coverUrl:'images5/web/sasaenghwal.webp', category:'food', description:'파스타와 피자, 브런치를 즐기는 공간.\n친구와 식사하고 이야기하며\n느긋하게 머물러보세요.', media:['images5/web/sasaenghwal.webp'], source:'https://xn--vf4bods13e.com/'},
