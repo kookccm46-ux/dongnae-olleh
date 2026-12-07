@@ -28,7 +28,7 @@ body {
   color: var(--ink);
   font-family: 'Gowun Dodum', sans-serif;
   background: #fff;
-  font-size: 16px;
+  font-size: 15px;
   line-height: 1.65
 }
 
@@ -74,7 +74,7 @@ img {
   display: flex;
   gap: 30px;
   align-items: center;
-  font-size: 14px
+  font-size: 15px
 }
 
 .site-header nav a {
@@ -488,7 +488,7 @@ img {
 }
 
 .course-card span {
-  font-size: 12px;
+  font-size: 15px;
   color: var(--muted);
   margin-top: 4px
 }
@@ -539,7 +539,7 @@ img {
 
 .event-grid {
   max-width: 1000px;
-  margin: 0 auto 30px;
+  margin: 0 auto 32px;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 18px
@@ -551,7 +551,7 @@ img {
   border-radius: 17px;
   overflow: hidden;
   box-shadow: 0 8px 20px #563d2e13;
-  text-align: left
+  text-align: center
 }
 
 .event-grid img {
