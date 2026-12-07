@@ -6,7 +6,9 @@
   --peach: #f6d2c1;
   --green: #78967f;
   --cream: #fffaf6;
-  --blue: #e5edf7
+  --blue: #e5edf7;
+  --section-space: clamp(56px, 7vw, 104px);
+  --section-title-gap: clamp(28px, 3vw, 40px);
 }
 
 * {
@@ -197,13 +199,14 @@ img {
 }
 
 .section {
-  padding: 112px 24px;
+  padding: 64px 20px;
   text-align: center
 }
 
 .section-title {
-  margin: 0 auto 44px;
-  max-width: 760px
+  margin: 0 auto var(--section-title-gap);
+  max-width: 760px;
+  margin-bottom: 30px;
 }
 
 .eyebrow {
@@ -216,17 +219,14 @@ img {
 .section-title h2,
 .stamp-copy h2 {
   font-family: 'Nanum Myeongjo', serif;
-  font-size: 36px;
-  line-height: 1.4;
-  margin: 7px 0 6px;
-  letter-spacing: -.055em
+  font-size: clamp(26px, 7vw, 32px);
+  line-height: 1.35;
+  margin: 7px 0 10px;
 }
 
 .section-title p,
 .stamp-copy p {
-  color: var(--muted);
   font-size: 15px;
-  margin: 0
 }
 
 .picks {
@@ -311,9 +311,10 @@ img {
   margin: auto;
   display: grid;
   grid-template-columns: minmax(0, 1.45fr) minmax(250px, .65fr);
-  gap: 50px;
+  gap: 100px;
   align-items: center;
-  text-align: left
+  text-align: left;
+  font-size: 15px;
 }
 
 .map-art {
@@ -982,7 +983,8 @@ img {
   }
 
   .hero-copy h1 {
-    font-size: 39px
+    font-size: clamp(42px, 5vw, 70px);
+  line-height: 1.32;
   }
 
   .hero-copy>span {
@@ -2137,7 +2139,7 @@ img {
   cursor: default;
 }
 
-@media (max-width: 800px) {
+@media (max-width: 600px) {
 
   .event-section,
   .stamp-section {
