@@ -146,11 +146,13 @@
       .program-card { transition:none; }
     }
   </style>
+<script src="js/mobile-nav.js" defer></script>
+<link rel="stylesheet" href="css/mobile.css">
 </head>
 <body class="festival-page">
 <div id="wrap">
   <header class="site-header"><a class="brand" href="index.html"><img src="images6/main logo.svg" alt="동래올래"></a>
-    <nav aria-label="주요 메뉴"><a href="about.html">동래에 대하여</a><a href="events.html" aria-current="page">이벤트/행사안내</a><a href="stamp.html">스탬프투어</a><a href="goods.html">굿즈샵</a></nav>
+    <button class="site-menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobile-site-nav"><span class="menu-line"></span><span class="menu-line"></span><span class="menu-line"></span></button><nav id="mobile-site-nav" aria-label="주요 메뉴"><a href="about.html">동래에 대하여</a><a href="events.html" aria-current="page">축제•행사안내</a><a href="stamp.html">스탬프투어</a><a href="goods.html">굿즈샵</a></nav>
   </header>
   <main>
     <section class="festival-hero" aria-label="동래읍성역사축제">
